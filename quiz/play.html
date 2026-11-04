@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>طالب · كويز خلايا النبات</title>
+<meta name="theme-color" content="#163A2B">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/quiz.css">
+</head>
+<body class="play">
+<div class="banner" id="banner" hidden></div>
+<header class="ptop">
+  <span class="who" id="who">كويز الأحياء</span>
+  <span class="qn" id="qn"></span>
+  <span class="sc" id="sc" hidden></span>
+</header>
+
+<section class="pv" id="pv-join">
+  <form class="pjoin" id="joinForm" autocomplete="off">
+    <div class="head"><span class="k">كويز · خلايا النبات وأنسجته</span><h1>اكتب اسمك</h1></div>
+    <input class="input" id="nameIn" maxlength="20" placeholder="الاسم" aria-label="الاسم" enterkeyhint="go">
+    <button class="btn btn-primary btn-lg btn-block" id="joinBtn" type="submit">دخول</button>
+    <p class="note" id="joinNote"></p>
+  </form>
+</section>
+
+<section class="pv" id="pv-wait">
+  <div class="pcenter">
+    <h2 id="waitTitle">أنت في الكويز</h2>
+    <div class="nameplate" id="waitName"></div>
+    <p id="waitText">انظر إلى الشاشة، سيبدأ الكويز قريبًا.</p>
+    <div class="spinner"></div>
+  </div>
+</section>
+
+<section class="pv" id="pv-intro">
+  <div class="pcenter">
+    <p class="hphase" id="introQn"></p>
+    <h1>استعد…</h1>
+    <p>اقرأ السؤال على الشاشة.</p>
+  </div>
+</section>
+
+<section class="pv" id="pv-answer"><div class="pgrid4" id="btns"></div></section>
+
+<section class="pv" id="pv-sent">
+  <div class="pcenter">
+    <div class="chosen" id="chosen"></div>
+    <h2 id="sentTitle">تم إرسال إجابتك</h2>
+    <p id="sentText">انتظر النتيجة على الشاشة.</p>
+  </div>
+</section>
+
+<section class="pv" id="pv-result"><div class="resbox" id="resbox"></div><div class="resinfo" id="resinfo"></div></section>
+
+<section class="pv" id="pv-final"><div class="pcenter" id="finalBox"></div></section>
+
+<section class="pv" id="pv-kicked">
+  <div class="pcenter"><h2>تمت إزالتك من الكويز</h2><p>أزالك المضيف من هذه الجولة.</p></div>
+</section>
+
+<script src="../assets/vendor/mqtt.min.js"></script>
+<script src="../assets/js/quiz-core.js"></script>
+<script src="../assets/js/play.js"></script>
+</body>
+</html>

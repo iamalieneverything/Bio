@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خلايا النبات وأنسجته · الأحياء 6-1</title>
+<meta name="description" content="شرح درس خلايا النبات وأنسجته (6-1) مع اختبار تفاعلي مباشر.">
+<meta name="theme-color" content="#163A2B">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+  .hero { padding: 56px 0 36px; border-bottom: 1px solid var(--line); }
+  .hero-top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; color: var(--ink-2); font-weight: 500; }
+  .hero-top .badge-num { background: var(--maroon); color: #fff; height: 34px; min-width: 58px; font-size: 19px; }
+  .hero h1 { font-size: clamp(34px, 5.6vw, 60px); color: var(--green-900); letter-spacing: -.01em; }
+  .hero .en { display: block; text-align: right; font-size: clamp(18px, 2.4vw, 26px); margin-top: 6px; }
+  .idea {
+    margin-top: 26px; display: flex; gap: 14px; align-items: flex-start;
+    padding: 16px 18px; background: var(--surface); border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--green-700); border-radius: var(--radius); max-width: 720px;
+  }
+  .idea b { color: var(--green-800); white-space: nowrap; }
+  .entries { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 36px 0; }
+  .entry {
+    position: relative; display: flex; flex-direction: column; gap: 10px;
+    padding: 28px 26px 24px; min-height: 230px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+    text-decoration: none; color: var(--ink); box-shadow: var(--shadow);
+    transition: border-color .15s, transform .15s;
+  }
+  .entry:hover { border-color: var(--green-600); transform: translateY(-2px); }
+  .entry .kicker { font-size: 14px; font-weight: 600; color: var(--maroon); }
+  .entry h2 { font-size: 32px; color: var(--green-900); }
+  .entry p { color: var(--ink-2); font-size: 16px; max-width: 34ch; }
+  .entry .go { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--green-700); }
+  .entry .go svg { width: 18px; height: 18px; }
+  .entry.quiz { background: var(--green-900); border-color: var(--green-900); color: #fff; }
+  .entry.quiz h2 { color: #fff; }
+  .entry.quiz p { color: rgba(255,255,255,.78); }
+  .entry.quiz .kicker { color: #E9C77A; }
+  .entry.quiz .go { color: #fff; }
+  .entry .swatches { position: absolute; inset-block-start: 26px; inset-inline-end: 24px; display: grid; grid-template-columns: repeat(2, 18px); gap: 4px; }
+  .entry .swatches i { width: 18px; height: 18px; border-radius: 3px; }
+  .presenters h3 { font-size: 15px; color: var(--ink-3); font-weight: 600; margin-bottom: 12px; }
+  .plist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; background: var(--surface); }
+  .plist li + li { border-inline-start: 1px solid var(--line); }
+  .plist a { display: block; padding: 16px 18px; text-decoration: none; color: var(--ink); height: 100%; }
+  .plist a:hover { background: var(--green-50); }
+  .plist .n { font-size: 13px; font-weight: 600; color: var(--maroon); }
+  .plist b { display: block; font-size: 18px; margin: 2px 0 4px; }
+  .plist span { font-size: 14px; color: var(--ink-2); line-height: 1.5; display: block; }
+  @media (max-width: 820px) {
+    .entries { grid-template-columns: 1fr; }
+    .plist { grid-template-columns: 1fr 1fr; }
+    .plist li:nth-child(3) { border-inline-start: 0; }
+    .plist li:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .sitebar nav { display: none; }
+  }
+  @media (max-width: 460px) { .plist { grid-template-columns: 1fr; } .plist li + li { border-inline-start: 0; border-top: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<header class="sitebar">
+  <a class="brand" href="./">
+    <span class="badge-num">6-1</span>
+    <span class="brand-text"><b>خلايا النبات وأنسجته</b><small>مادة الأحياء</small></span>
+  </a>
+  <nav aria-label="التنقل">
+    <a href="./" aria-current="page">الرئيسية</a>
+    <a href="lesson.html">الدرس</a>
+    <a href="quiz/">كويز</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-top"><span class="badge-num">6-1</span><span>الأحياء · الصفحات 150–157</span></div>
+    <h1>خلايا النبات وأنسجته</h1>
+    <span class="en">Plant Cells and Tissues</span>
+    <div class="idea"><b>الفكرة الرئيسة</b><span>تتكون أنسجة النباتات من خلايا مختلفة.</span></div>
+  </section>
+
+  <section class="entries" aria-label="الأقسام">
+    <a class="entry" href="lesson.html">
+      <span class="kicker">القسم الأول</span>
+      <h2>الدرس</h2>
+      <p>شرح الدرس في أربعة أجزاء، يقدّم كل جزء طالب من المجموعة.</p>
+      <span class="go">ابدأ الشرح <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l-6 6 6 6"/></svg></span>
+    </a>
+    <a class="entry quiz" href="quiz/">
+      <span class="swatches" aria-hidden="true"><i style="background:var(--a0)"></i><i style="background:var(--a1)"></i><i style="background:var(--a2)"></i><i style="background:var(--a3)"></i></span>
+      <span class="kicker">القسم الثاني</span>
+      <h2>كويز</h2>
+      <p>25 سؤالًا تفاعليًا مباشرًا: يجيب الطلاب من جوالاتهم، وتظهر النتائج على الشاشة.</p>
+      <span class="go">ادخل الكويز <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l-6 6 6 6"/></svg></span>
+    </a>
+  </section>
+
+  <section class="presenters" aria-label="المقدمون">
+    <h3>أجزاء الدرس والمقدمون</h3>
+    <ol class="plist">
+      <li><a href="lesson.html#p1"><span class="n">الجزء 1</span><b>حسن الشخص</b><span>خلايا النبات والخلايا البرنشيمية</span></a></li>
+      <li><a href="lesson.html#p2"><span class="n">الجزء 2</span><b>ميثم الشهابي</b><span>الخلايا الكولنشيمية والإسكلرنشيمية</span></a></li>
+      <li><a href="lesson.html#p3"><span class="n">الجزء 3</span><b>محمد العيسى</b><span>الأنسجة المولدة والأنسجة الخارجية</span></a></li>
+      <li><a href="lesson.html#p4"><span class="n">الجزء 4</span><b>حسين بن أحمد</b><span>الأنسجة الوعائية والأنسجة الأساسية</span></a></li>
+    </ol>
+  </section>
+
+  <p class="footer-note">المحتوى من كتاب الأحياء، القسم 6-1 «خلايا النبات وأنسجته»، الصفحات 150–157.</p>
+</main>
+</body>
+</html>

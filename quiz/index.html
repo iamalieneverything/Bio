@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كويز · خلايا النبات وأنسجته</title>
+<meta name="theme-color" content="#163A2B">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/quiz.css">
+</head>
+<body>
+<header class="sitebar">
+  <a class="brand" href="../">
+    <span class="badge-num">6-1</span>
+    <span class="brand-text"><b>خلايا النبات وأنسجته</b><small>مادة الأحياء</small></span>
+  </a>
+  <nav aria-label="التنقل">
+    <a href="../">الرئيسية</a>
+    <a href="../lesson.html">الدرس</a>
+    <a href="./" aria-current="page">كويز</a>
+  </nav>
+</header>
+
+<main class="wrap roles-wrap">
+  <div class="roles-head">
+    <span class="k">كويز تفاعلي · 25 سؤالًا</span>
+    <h1>اختر دورك</h1>
+    <p>الطلاب يدخلون من «طالب». الشاشة والمضيف للمقدّمين فقط.</p>
+  </div>
+  <div class="roles">
+    <a class="role student" data-href="play.html" href="play.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
+      <h2>طالب</h2>
+      <p>اكتب اسمك، ثم أجب عن الأسئلة من جوالك بالضغط على اللون الصحيح.</p>
+      <span class="go">دخول ←</span>
+    </a>
+    <a class="role" data-href="screen.html" href="screen.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></svg></span>
+      <h2>الشاشة</h2>
+      <p>تُعرض على السبورة: رمز الدخول، الأسئلة، الترتيب، والنتائج النهائية.</p>
+      <span class="lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>تتطلب رمزًا</span>
+    </a>
+    <a class="role" data-href="host.html" href="host.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span>
+      <h2>المضيف</h2>
+      <p>لوحة التحكم من الجوال: البدء، السؤال التالي، عرض أفضل 5، والنهاية.</p>
+      <span class="lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>تتطلب رمزًا</span>
+    </a>
+  </div>
+</main>
+<script>
+  // keep test parameters (room / relay) when moving between quiz pages
+  (function () {
+    var q = location.search;
+    if (!q) return;
+    document.querySelectorAll('.role').forEach(function (a) { a.href = a.getAttribute('data-href') + q; });
+  })();
+</script>
+</body>
+</html>

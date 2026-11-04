@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشاشة · كويز خلايا النبات</title>
+<meta name="theme-color" content="#163A2B">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/quiz.css">
+</head>
+<body class="screen" data-ph="boot">
+<div class="banner" id="netBanner" hidden>جارٍ الاتصال بالخادم… تأكد من اتصال هذا الجهاز بالإنترنت.</div>
+<header class="sbar">
+  <span class="brand"><span class="badge-num">6-1</span><b>كويز · خلايا النبات وأنسجته</b></span>
+  <span class="counter" id="counter"></span>
+  <span class="pcount" id="pcount"></span>
+  <span class="status is-wait" id="net">جارٍ الاتصال…</span>
+</header>
+
+<section class="sview" id="v-boot"><div class="spinner"></div></section>
+
+<section class="sview" id="v-lobby">
+  <div class="lp">
+    <div class="lp-head"><h2>المشاركون</h2><span class="count" id="lobbyCount">0</span></div>
+    <ul class="pgrid" id="lobbyList"></ul>
+    <p class="empty" id="lobbyEmpty">لم ينضم أحد بعد</p>
+  </div>
+  <div class="lj">
+    <h1>انضم إلى الكويز</h1>
+    <div class="qrbox" id="qr"></div>
+    <ol class="steps"><li><b>1</b>امسح الرمز</li><li><b>2</b>اختر «طالب»</li><li><b>3</b>اكتب اسمك</li></ol>
+    <div class="joinurl" id="joinUrl"></div>
+    <div class="waiting"><span class="spinner"></span><span>بانتظار المضيف لبدء الكويز</span></div>
+    <p class="keyhint">احتياطيًا: مفتاح المسافة في هذا الجهاز ينفّذ الخطوة التالية.</p>
+  </div>
+</section>
+
+<section class="sview" id="v-intro">
+  <div class="qn" id="introNum"></div>
+  <h2 id="introText"></h2>
+  <div class="ibar" id="introBar"><i></i></div>
+</section>
+
+<section class="sview" id="v-q">
+  <div class="qbar"><span class="qnum" id="qNum"></span><h2 id="qText"></h2></div>
+  <div class="qmid">
+    <div class="timer" id="timer">
+      <svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="timerFg" cx="60" cy="60" r="52"/></svg>
+      <b id="timerNum"></b>
+    </div>
+    <h2 class="qbig" id="qBig"></h2>
+    <div class="chart" id="chart"></div>
+    <div class="answered"><b id="ansCount">0</b><span id="ansOf">إجابة</span></div>
+  </div>
+  <div class="tiles" id="tiles"></div>
+</section>
+
+<section class="sview" id="v-board">
+  <h2 id="boardTitle">أفضل 5</h2>
+  <p class="sub" id="boardSub"></p>
+  <ol class="board" id="board"></ol>
+</section>
+
+<section class="sview" id="v-final">
+  <h2 class="t">النتائج النهائية</h2>
+  <div class="podium" id="podium"></div>
+  <div class="finalrest" id="finalRest" hidden></div>
+</section>
+
+<section class="sview" id="v-standby">
+  <h2>تعمل شاشة أخرى الآن</h2>
+  <p>فُتحت صفحة «الشاشة» على جهاز آخر وأصبحت هي المسؤولة عن الكويز. أغلق هذه الصفحة، أو ابدأ لعبة جديدة من هنا.</p>
+  <button class="btn btn-primary btn-lg" id="takeover">بدء لعبة جديدة من هذه الشاشة</button>
+</section>
+
+
+<script src="../assets/vendor/mqtt.min.js"></script>
+<script src="../assets/vendor/qrcode.js"></script>
+<script src="../assets/js/questions.js"></script>
+<script src="../assets/js/quiz-core.js"></script>
+<script src="../assets/js/screen.js"></script>
+</body>
+</html>
