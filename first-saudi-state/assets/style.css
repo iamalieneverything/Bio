@@ -28,6 +28,7 @@ nav a:hover{color:var(--green);text-decoration:underline;text-decoration-thickne
 .hero{background:var(--green);color:#fff;overflow:hidden}
 .lead{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:end;padding-block:56px 40px}
 h1{font-size:clamp(46px,7vw,92px);line-height:1.2}
+.by{font-size:20px;margin-bottom:10px}.by strong{font-weight:700;color:var(--lamp)}
 .span{font:500 clamp(19px,2vw,24px)/1.5 Plex,sans-serif;color:var(--lamp);margin-top:14px}
 .intro{font-size:19px;max-width:34em;margin-top:10px}
 .event{border-inline-start:3px solid var(--mud);padding-inline-start:24px;min-height:268px;display:flex;flex-direction:column}
