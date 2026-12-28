@@ -51,7 +51,7 @@ footer{background:var(--deep);color:#fff;padding:22px 0}footer .wrap{display:fle
  .hero{height:max(660px,min(100svh,800px))}.top{font-size:17px}.title{width:auto;padding-top:26px}.kind{font-size:22px}h1{font-size:112px}
  .modes button{padding:6px 15px}.cap{max-width:17em;line-height:1.75}
  .crater,.chim,.cone{display:none}
- .under{padding-top:56px}.under section{width:auto;margin-left:58px;padding:4px 0}.under section+section{margin-top:48px}
+ .under{padding-top:56px}.under section{width:auto;margin-left:58px;padding:4px 0;box-shadow:0 0 8px 8px var(--bas)}.under section+section{margin-top:48px}
  .chamber svg{width:620px}.chamber{height:250px}.pipe{bottom:200px}.chamber span{left:46px;transform:none;bottom:78px}
  .cause,.pair{grid-template-columns:1fr;gap:36px}.deep,.day,.watch,.safe{padding:60px 0}.seis{height:84px}th{width:50%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pipe{animation:none}.flow path{transition:none!important}}
